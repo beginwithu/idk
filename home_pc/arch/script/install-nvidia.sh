@@ -1,9 +1,20 @@
-#!/bin/sh
+#!/usr/bin/env bash
 
-sudo pacman -Sy nvidia-open \
-                nvidia-utils \
-                lib32-nvidia-utils \
-                lib32-opencl-nvidia \
-                opencl-nvidia \
-                libva-nvidia-driver \
-                nvidia-settings 
+ PACKAGES=(
+    linux-zen-headers
+    ananicy-cpp
+    cachyos-settings
+    cachyos-ananicy-rules
+    vulkan-tools
+    gamemode 
+    lib32-gamemode
+    libva-nvidia-driver 
+    lib32-opencl-nvidia
+    lib32-nvidia-utils 
+    opencl-nvidia 
+    nvidia-open-dkms 
+    nvidia-utils 
+    nvidia-settings
+)
+
+sudo pacman -Syu "${PACKAGES[@]}"
