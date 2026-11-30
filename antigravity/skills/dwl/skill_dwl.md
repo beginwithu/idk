@@ -42,7 +42,7 @@
 
 ### 1.1 Matching `dwl` Versions to `wlroots`
 Because [wlroots](https://gitlab.freedesktop.org/wlroots/wlroots) evolves rapidly and makes breaking API changes between minor releases (`0.17`, `0.18`, `0.19`, etc.), **your `dwl` version must match the installed `wlroots` minor version**:
-- **Stable releases / `0.x` branches:** Target released versions of `wlroots` shipped by Linux distributions (for example, `dwl 0.7` targets `wlroots 0.18`, and `dwl 0.8` targets `wlroots 0.19`, as tracked in the [Arch Linux `dwl` package](https://aur.archlinux.org/packages/dwl)).
+- **Stable releases / `0.x` branches:** Target released versions of `wlroots` shipped by Linux distributions (for example, `dwl 0.8` targets `wlroots 0.19`, and `dwl 0.9` targets `wlroots 0.20`, as tracked in the [Arch Linux `dwl` package](https://aur.archlinux.org/packages/dwl)).
 - **`main` branch:** Tracks upstream development (often targeting `wlroots` git or the newest release; check the upstream `README.md` before building).
 
 ### 1.2 Dependencies
@@ -72,10 +72,10 @@ cd dwl
 
 # 2. Check out the release tag matching your system's wlroots version (e.g., v0.8 or v0.7)
 git tag -l
-git checkout v0.8
+git checkout v0.9
 
 # 3. Verify pkg-config can locate wlroots
-pkg-config --modversion wlroots-0.19 || pkg-config --modversion wlroots-0.18
+pkg-config --modversion wlroots-0.20 || pkg-config --modversion wlroots-0.19
 ```
 
 To enable XWayland, open `config.mk` and uncomment the two XWayland lines:
