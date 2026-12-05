@@ -11,7 +11,7 @@
     lib32-opencl-nvidia
     lib32-nvidia-utils 
     opencl-nvidia 
-    nvidia-open-dkms 
+    nvidia-open
     nvidia-utils 
     nvidia-settings
 )
