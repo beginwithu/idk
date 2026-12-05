@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 
  PACKAGES=(
-    linux-zen-headers
     ananicy-cpp
     cachyos-settings
     cachyos-ananicy-rules
