@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-16"?>
+<ArrayOfProfile>
+  <Profile>
+    <ProfileName>MsiAppPlayer</ProfileName>
+    <Executeables>
+      <string>c:/program files/bluestacks_msi5/hd-player.exe</string>
+    </Executeables>
+    <Settings />
+    <ExecutableFindFiles />
+  </Profile>
+</ArrayOfProfile>
